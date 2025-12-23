@@ -13,7 +13,7 @@ Build a multilingual (Dutch/English) bed and breakfast website for B&B Lisa feat
 
 **Language/Version**: PHP 8.1+ (backend via WordPress), HTML5/CSS3/JavaScript ES6+ (frontend)
 
-**Framework**: WordPress 6.4+ CMS with custom theme and plugins
+**Framework**: WordPress 6.9+ CMS with custom theme and plugins
 
 **Framework Rationale**: 
 WordPress selected over vanilla PHP for significant advantages:
@@ -36,7 +36,7 @@ Python was evaluated but rejected for strato.nl deployment:
 - See [research.md](research.md#hosting-platform-analysis-stratonl) for detailed analysis
 
 **Primary Dependencies**: 
-- WordPress Core 6.4+
+- WordPress Core 6.9+
 - MySQL database (included with strato.nl hosting)
 - Plugins: WPML or Polylang (multilingual), Contact Form 7 or WPForms (forms)
 - Custom Plugin: B&B Lisa Channel Manager (API integration)

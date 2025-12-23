@@ -8,7 +8,7 @@
 	convertWarningsToExceptions="true"
 	>
 	<testsuites>
-		<testsuite name="B&B Lisa Channel Manager Plugin Test Suite">
+		<testsuite name="B&amp;B Lisa Channel Manager Plugin Test Suite">
 			<directory suffix="-test.php">./tests/</directory>
 		</testsuite>
 	</testsuites>

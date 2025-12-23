@@ -27,7 +27,7 @@
 
 **Purpose**: WordPress installation and project initialization
 
-- [ ] T001 Install WordPress 6.4+ locally via Local by Flywheel or MAMP with PHP 8.1+ and MySQL 5.7+
+- [ ] T001 Install WordPress 6.9+ locally via Local by Flywheel or MAMP with PHP 8.1+ and MySQL 5.7+
 - [ ] T002 Install WPML or Polylang plugin for multilingual support (Dutch/English)
 - [ ] T003 [P] Install Contact Form 7 or WPForms Lite plugin for forms
 - [ ] T004 [P] Install Advanced Custom Fields (ACF) plugin for custom post type metadata
