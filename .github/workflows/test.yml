@@ -1,0 +1,175 @@
+name: WordPress Plugin Tests
+
+on:
+  pull_request:
+    branches: [ main, develop ]
+    paths:
+      - 'wp-content/plugins/bblisa-channel-manager/**'
+      - 'wp-content/themes/bblisa-theme/**'
+      - '.github/workflows/test.yml'
+  push:
+    branches: [ main, develop ]
+    paths:
+      - 'wp-content/plugins/bblisa-channel-manager/**'
+      - 'wp-content/themes/bblisa-theme/**'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    strategy:
+      matrix:
+        php: ['8.1', '8.2']
+        wordpress: ['6.4', 'latest']
+    
+    name: PHP ${{ matrix.php }} - WordPress ${{ matrix.wordpress }}
+    
+    services:
+      mysql:
+        image: mysql:5.7
+        env:
+          MYSQL_ROOT_PASSWORD: root
+          MYSQL_DATABASE: wordpress_test
+        ports:
+          - 3306:3306
+        options: --health-cmd="mysqladmin ping" --health-interval=10s --health-timeout=5s --health-retries=3
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: mysqli, mbstring, json, curl
+          coverage: none
+      
+      - name: Get Composer cache directory
+        id: composer-cache
+        run: echo "dir=$(composer config cache-files-dir)" >> $GITHUB_OUTPUT
+      
+      - name: Cache Composer dependencies
+        uses: actions/cache@v3
+        with:
+          path: ${{ steps.composer-cache.outputs.dir }}
+          key: ${{ runner.os }}-composer-${{ hashFiles('**/composer.lock') }}
+          restore-keys: ${{ runner.os }}-composer-
+      
+      - name: Install Composer dependencies (if composer.json exists)
+        run: |
+          if [ -f "composer.json" ]; then
+            composer install --prefer-dist --no-progress --no-suggest
+          else
+            echo "No composer.json found, skipping Composer install"
+          fi
+      
+      - name: Install WordPress test suite
+        run: |
+          bash wp-content/plugins/bblisa-channel-manager/bin/install-wp-tests.sh wordpress_test root root 127.0.0.1 ${{ matrix.wordpress }}
+        env:
+          WP_VERSION: ${{ matrix.wordpress }}
+      
+      - name: Run PHPUnit tests for custom plugin
+        run: |
+          cd wp-content/plugins/bblisa-channel-manager
+          if [ -f "phpunit.xml" ] || [ -f "phpunit.xml.dist" ]; then
+            vendor/bin/phpunit --coverage-text --coverage-clover=coverage.xml
+          else
+            echo "⚠️  No phpunit.xml found - tests not yet implemented"
+            echo "❌ Tests are required per constitution amendment 1.1.0"
+            exit 1
+          fi
+      
+      - name: Check test coverage threshold (80% minimum)
+        run: |
+          cd wp-content/plugins/bblisa-channel-manager
+          if [ -f "coverage.xml" ]; then
+            php -r "
+              \$xml = simplexml_load_file('coverage.xml');
+              \$metrics = \$xml->project->metrics;
+              \$coverage = (\$metrics['coveredstatements'] / \$metrics['statements']) * 100;
+              echo 'Code coverage: ' . number_format(\$coverage, 2) . '%' . PHP_EOL;
+              if (\$coverage < 80) {
+                echo '❌ Coverage below 80% threshold (constitution requirement)' . PHP_EOL;
+                exit(1);
+              }
+              echo '✅ Coverage meets 80% threshold' . PHP_EOL;
+            "
+          else
+            echo "⚠️  No coverage report generated"
+          fi
+      
+      - name: WordPress Coding Standards check
+        run: |
+          if [ -d "wp-content/plugins/bblisa-channel-manager" ]; then
+            composer global require wp-coding-standards/wpcs
+            phpcs --config-set installed_paths ~/.composer/vendor/wp-coding-standards/wpcs
+            phpcs --standard=WordPress wp-content/plugins/bblisa-channel-manager --extensions=php --ignore=*/vendor/*,*/tests/*,*/node_modules/* --warning-severity=0 || echo "⚠️  Coding standards issues found (non-blocking)"
+          fi
+      
+      - name: Upload coverage reports to Codecov (optional)
+        if: matrix.php == '8.1' && matrix.wordpress == 'latest'
+        uses: codecov/codecov-action@v3
+        with:
+          files: ./wp-content/plugins/bblisa-channel-manager/coverage.xml
+          flags: unittests
+          fail_ci_if_error: false
+  
+  theme-checks:
+    runs-on: ubuntu-latest
+    name: Theme Standards Check
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.1'
+      
+      - name: Check theme file structure
+        run: |
+          if [ ! -f "wp-content/themes/bblisa-theme/style.css" ]; then
+            echo "❌ Missing required style.css in theme"
+            exit 1
+          fi
+          if [ ! -f "wp-content/themes/bblisa-theme/functions.php" ]; then
+            echo "❌ Missing required functions.php in theme"
+            exit 1
+          fi
+          echo "✅ Theme structure looks good"
+      
+      - name: Validate theme header in style.css
+        run: |
+          if ! grep -q "Theme Name:" wp-content/themes/bblisa-theme/style.css; then
+            echo "❌ Missing 'Theme Name:' header in style.css"
+            exit 1
+          fi
+          echo "✅ Theme header validated"
+  
+  security-check:
+    runs-on: ubuntu-latest
+    name: Security Checks
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Check for exposed secrets
+        run: |
+          # Check for hardcoded credentials or API keys in custom code
+          if grep -r "api_key\s*=\s*['\"][^'\"]*['\"]" wp-content/plugins/bblisa-channel-manager --include="*.php" | grep -v "your_api_key_here\|example\|placeholder\|TODO"; then
+            echo "❌ Potential hardcoded API key found"
+            exit 1
+          fi
+          echo "✅ No obvious hardcoded secrets detected"
+      
+      - name: Check for SQL injection patterns
+        run: |
+          # Basic check for direct SQL without prepare()
+          if grep -rn '\$wpdb->query.*\$_' wp-content/plugins/bblisa-channel-manager --include="*.php"; then
+            echo "⚠️  Potential SQL injection vulnerability - always use \$wpdb->prepare()"
+          fi
+          echo "✅ SQL injection check complete"
