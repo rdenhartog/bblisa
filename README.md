@@ -42,7 +42,7 @@ De site is gepubliceerd met **GitHub Pages** via branch `main`, map `/ (root)`:
 ```
 bb-lisa/
 ├── index.html                  Home: hero, welkom, accommodaties, aan het water, reviews, omgeving, praktisch
-├── omgeving.html               Omgeving & tips: filters, 16 tips, afstanden, eten & drinken
+├── omgeving.html               Omgeving & tips: filters, 17 tips, afstanden, eten & drinken
 ├── contact.html                Contactgegevens, kaart, reserveringsformulier, route, FAQ
 ├── algemene-voorwaarden.html   Algemene voorwaarden
 ├── privacybeleid.html          Privacybeleid
@@ -134,5 +134,10 @@ Let op:
 | `local-bourtange.webp` | [Bourtange (40018).jpg](https://commons.wikimedia.org/wiki/File:Bourtange_(40018).jpg) | Optilete | CC BY-SA 4.0 |
 | `local-vosbergen.webp` | [Museum Vosbergen - 05.JPG](https://commons.wikimedia.org/wiki/File:Museum_Vosbergen_-_05.JPG) | Ymnes | CC BY-SA 4.0 |
 | `local-golf.webp` | [Golfpark Exloo 2.JPG](https://commons.wikimedia.org/wiki/File:Golfpark_Exloo_2.JPG) | Robvoor | CC BY-SA 3.0 |
+| `local-fcgroningen.webp` | [Fcgroningenentree.jpg](https://commons.wikimedia.org/wiki/File:Fcgroningenentree.jpg) | Rickazio | CC BY-SA 3.0 |
 
 CC BY-SA 4.0-beelden mogen worden hergebruikt onder vermelding van auteur en licentie; bewerkte versies (zoals de verkleinde WebP's hier) vallen onder dezelfde licentie. De credits staan ook onderaan `omgeving.html`.
+
+### Beeldmerk "Er gaat niets boven Groningen"
+
+De kaart "Groningen in 10 minuten" gebruikt het ronde beeldmerk met de G (kleur `groeninga`) uit de gratis toolkit van Merk Groningen / Marketing Groningen: <https://www.marketinggroningen.nl/nl/merk-groningen/toolkit-tools-voor-trots/beeldmerken>. Volgens de toolkit mag het beeldmerk op eigen kanalen, waaronder de website, worden gebruikt. Regels: niet vervormen, niet van kleur veranderen, geen effecten toevoegen en klein met vrije ruimte plaatsen. Het bestand staat als `assets/beeldmerk-groningen.png` (578×578, ongewijzigd overgenomen).
