@@ -42,7 +42,7 @@ De site is gepubliceerd met **GitHub Pages** via branch `main`, map `/ (root)`:
 ```
 bb-lisa/
 ├── index.html                  Home: hero, welkom, accommodaties, aan het water, reviews, omgeving, praktisch
-├── omgeving.html               Omgeving & tips: filters, 17 tips, afstanden, eten & drinken
+├── omgeving.html               Omgeving & tips: filters, 18 tips, afstanden, eten & drinken
 ├── contact.html                Contactgegevens, kaart, reserveringsformulier, route, FAQ
 ├── algemene-voorwaarden.html   Algemene voorwaarden
 ├── privacybeleid.html          Privacybeleid
@@ -126,7 +126,8 @@ Let op:
 | `local-forum.webp` | [Forum Groningen, 22 Augustus 2022 - 02.jpg](https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_02.jpg) | OlafJanssen | CC BY-SA 4.0 |
 | `local-drentsche-aa.webp` | [20170601 Nationaal Park De Drentsche Aa Oudemolensche Diep2.jpg](https://commons.wikimedia.org/wiki/File:20170601_Nationaal_Park_De_Drentsche_Aa_Oudemolensche_Diep2.jpg) | Gouwenaar | CC0 |
 | `local-hortus.webp` | [Doorgang in muur. Locatie, Chinese tuin Het Verborgen Rijk van Ming. Locatie. Hortus Haren 01.jpg](https://commons.wikimedia.org/wiki/File:Doorgang_in_muur._Locatie,_Chinese_tuin_Het_Verborgen_Rijk_van_Ming._Locatie._Hortus_Haren_01.jpg) | Dominicus Johannes Bergsma | CC BY-SA 4.0 |
-| `local-appelbergen.webp` | [Appelbergen - vennetje.jpg](https://commons.wikimedia.org/wiki/File:Appelbergen_-_vennetje.jpg) | Hardscarf | CC BY-SA 4.0 |
+| `local-braak.webp` | [20200526 De Braak4 Paterswolde.jpg](https://commons.wikimedia.org/wiki/File:20200526_De_Braak4_Paterswolde.jpg) | Gouwenaar | CC BY-SA 4.0 |
+| `local-frieseveen.webp` | [20200526 Friesche Veen1 Paterswolde.jpg](https://commons.wikimedia.org/wiki/File:20200526_Friesche_Veen1_Paterswolde.jpg) | Gouwenaar | CC BY-SA 4.0 |
 | `local-zuidlaardermeer.webp` | [6538.Zuidlaardermeer.Wolfsbarge.DeGroeve.Landschap.jpg](https://commons.wikimedia.org/wiki/File:6538.Zuidlaardermeer.Wolfsbarge.DeGroeve.Landschap.jpg) | Andre Hosper | CC BY-SA 4.0 |
 | `local-paterswoldsemeer.webp` | [Paterswoldsemeer - steiger.jpg](https://commons.wikimedia.org/wiki/File:Paterswoldsemeer_-_steiger.jpg) | Hardscarf | CC BY-SA 4.0 |
 | `local-hoornseplas.webp` | [0157.HoornsePlas.Paterswolde.Groningen.jpg](https://commons.wikimedia.org/wiki/File:0157.HoornsePlas.Paterswolde.Groningen.jpg) | Andre Hosper | CC BY-SA 4.0 |
@@ -138,6 +139,6 @@ Let op:
 
 CC BY-SA 4.0-beelden mogen worden hergebruikt onder vermelding van auteur en licentie; bewerkte versies (zoals de verkleinde WebP's hier) vallen onder dezelfde licentie. De credits staan ook onderaan `omgeving.html`.
 
-### Beeldmerk "Er gaat niets boven Groningen"
+### Logo Visit Groningen
 
-De kaart "Groningen in 10 minuten" gebruikt het ronde beeldmerk met de G (kleur `groeninga`) uit de gratis toolkit van Merk Groningen / Marketing Groningen: <https://www.marketinggroningen.nl/nl/merk-groningen/toolkit-tools-voor-trots/beeldmerken>. Volgens de toolkit mag het beeldmerk op eigen kanalen, waaronder de website, worden gebruikt. Regels: niet vervormen, niet van kleur veranderen, geen effecten toevoegen en klein met vrije ruimte plaatsen. Het bestand staat als `assets/beeldmerk-groningen.png` (578×578, ongewijzigd overgenomen).
+De kaart "Groningen in 10 minuten" gebruikt het officiële logo van Visit Groningen, overgenomen van <https://www.visitgroningen.nl> (`assets/visitgroningen-logo.svg`, 214×56, ongewijzigd).

@@ -1287,7 +1287,7 @@ strong { font-weight: 700; }
 .activity-card__tags .activity-card__tag { position: static; }
 .activity-card__body { display: flex; flex-direction: column; flex: 1; gap: 0.5rem; padding: 1.3rem 1.35rem 1.4rem; }
 .groningen-tip { display: flex; align-items: center; gap: 0.75rem; margin-top: auto; padding-top: 0.85rem; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 0.82rem; line-height: 1.45; text-decoration: none; }
-.groningen-tip img { flex: none; width: 60px; height: 60px; }
+.groningen-tip img { flex: none; width: 140px; height: auto; }
 .groningen-tip strong { display: block; color: var(--ink); font-size: 0.84rem; }
 .groningen-tip:hover strong { color: var(--deep); }
 .activity-card__body h3 { font-size: clamp(1.25rem, 2vw, 1.42rem); margin: 0; }
