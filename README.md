@@ -11,6 +11,32 @@ python3 -m http.server 8000
 
 Open daarna <http://localhost:8000>. De site werkt ook rechtstreeks vanaf een statische hosting (Netlify, GitHub Pages, eigen server) door de inhoud van deze map te uploaden.
 
+## GitHub Pages & eigen domein
+
+De site is gepubliceerd met **GitHub Pages** via branch `main`, map `/ (root)`:
+
+- **Live URL:** <https://rdenhartog.github.io/bblisa/>
+- **Repo:** <https://github.com/rdenhartog/bblisa> (moet **public** zijn; op het gratis plan ondersteunt GitHub Pages geen privérepo's — privérepo's vereisen een betaald plan)
+- Elke push naar `main` publiceert de site automatisch opnieuw (binnen ±1 minuut). Bekijk de voortgang onder *Actions* of *Settings → Pages*.
+
+### Opnieuw inschakelen (indien nodig)
+
+1. Repo → *Settings* → *Pages*.
+2. *Build and deployment* → Source: **Deploy from a branch**.
+3. Branch: `main`, map: `/ (root)` → *Save*.
+4. Na ±1 minuut staat de site op `https://rdenhartog.github.io/bblisa/`; HTTPS wordt automatisch geregeld.
+
+### Eigen domein koppelen (`www.bblisa.nl`)
+
+1. *Settings → Pages → Custom domain*: vul `www.bblisa.nl` in → *Save*. GitHub maakt een `CNAME`-bestand in de repo aan — niet verwijderen.
+2. Zet bij de domeinregistrar deze DNS-records:
+   - `www` → **CNAME** `rdenhartog.github.io`
+   - `bblisa.nl` (zonder www) → **A** `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - optioneel IPv6 **AAAA** → `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
+   - Bij Cloudflare: records op **DNS only** (grijze wolk) zetten.
+3. Wacht tot de DNS is bijgewerkt (minuten tot enkele uren) en zet daarna **Enforce HTTPS** aan.
+4. De canonical-URL's, `sitemap.xml` en `robots.txt` wijzen al naar `https://www.bblisa.nl/`. Zolang je alleen op `rdenhartog.github.io/bblisa/` test, verwijzen die nog naar het eigen domein; dat klopt zodra het domein is gekoppeld.
+
 ## Structuur
 
 ```
