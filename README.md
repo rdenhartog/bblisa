@@ -42,7 +42,7 @@ De site is gepubliceerd met **GitHub Pages** via branch `main`, map `/ (root)`:
 ```
 bb-lisa/
 ├── index.html                  Home: hero, welkom, accommodaties, aan het water, reviews, omgeving, praktisch
-├── omgeving.html               Omgeving & tips: filters, 15 tips, afstanden, eten & drinken
+├── omgeving.html               Omgeving & tips: filters, 16 tips, afstanden, eten & drinken
 ├── contact.html                Contactgegevens, kaart, reserveringsformulier, route, FAQ
 ├── algemene-voorwaarden.html   Algemene voorwaarden
 ├── privacybeleid.html          Privacybeleid
@@ -74,7 +74,7 @@ bb-lisa/
 - **Home** (`index.html`) — overlay-header, hero met uitzicht, collage, feature-strip, twee verblijfkaarten, diep-blauw "Aan het water"-blok, reviews met ratingoverzicht, omgevingsteasers, praktische info en CTA-band. Bevat JSON-LD `BedAndBreakfast`.
 - **Guesthouse** (`accommodaties/guesthouse.html`) — feitenbalk, omschrijving, fotogalerij met lightbox, indeling, voorzieningen, praktische info, plakkende boekingskaart, teasers en mobiele CTA-balk. JSON-LD `HotelRoom`.
 - **Tuinkamer** (`accommodaties/tuinkamer.html`) — zelfde opzet als het Guesthouse, toegespitst op de gelijkvloerse Tuinkamer.
-- **Omgeving** (`omgeving.html`) — "Aan het water"-blok, filterbare tips (`water`, `stad`, `cultuur`, `fietsen wandelen`, `natuur`, `dagtrips`), afstanden, eet- en drinktips, fotocredits.
+- **Omgeving** (`omgeving.html`) — "Aan het water"-blok, filterbare tips (`water`, `stad`, `cultuur`, `activiteit`, `fietsen wandelen`, `natuur`, `dagtrips`), afstanden, eet- en drinktips, fotocredits.
 - **Contact** (`contact.html`) — contactgegevens, OpenStreetMap-kaart, routekaarten (auto, bus, trein, boot), reserveringsformulier en FAQ (`details`/`summary`). JSON-LD `ContactPage` + `FAQPage`.
 - **Juridisch** — algemene voorwaarden en privacybeleid in een rustige leeslayout.
 
@@ -133,5 +133,6 @@ Let op:
 | `local-lauwersoog.webp` | [00 1287 Port of Lauwersoog.jpg](https://commons.wikimedia.org/wiki/File:00_1287_Port_of_Lauwersoog.jpg) | W. Bulach | CC BY-SA 4.0 |
 | `local-bourtange.webp` | [Bourtange (40018).jpg](https://commons.wikimedia.org/wiki/File:Bourtange_(40018).jpg) | Optilete | CC BY-SA 4.0 |
 | `local-vosbergen.webp` | [Museum Vosbergen - 05.JPG](https://commons.wikimedia.org/wiki/File:Museum_Vosbergen_-_05.JPG) | Ymnes | CC BY-SA 4.0 |
+| `local-golf.webp` | [Golfpark Exloo 2.JPG](https://commons.wikimedia.org/wiki/File:Golfpark_Exloo_2.JPG) | Robvoor | CC BY-SA 3.0 |
 
 CC BY-SA 4.0-beelden mogen worden hergebruikt onder vermelding van auteur en licentie; bewerkte versies (zoals de verkleinde WebP's hier) vallen onder dezelfde licentie. De credits staan ook onderaan `omgeving.html`.
