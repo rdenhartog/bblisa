@@ -73,7 +73,7 @@ bb-lisa/
 
 - **Home** (`index.html`) — overlay-header, hero met uitzicht, collage, feature-strip, twee verblijfkaarten, diep-blauw "Aan het water"-blok, reviews met ratingoverzicht, omgevingsteasers, praktische info en CTA-band. Bevat JSON-LD `BedAndBreakfast`.
 - **Guesthouse** (`accommodaties/guesthouse.html`) — feitenbalk, omschrijving, fotogalerij met lightbox, indeling, voorzieningen, praktische info, plakkende boekingskaart, teasers en mobiele CTA-balk. JSON-LD `HotelRoom`.
-- **Tuinkamer** (`accommodaties/tuinkamer.html`) — zelfde opzet als het Guesthouse, toegespitst op de gelijkvloerse Tuinkamer.
+- **Tuinkamer** (`accommodaties/tuinkamer.html`) — zelfde opzet als de Guesthouse, toegespitst op de gelijkvloerse Tuinkamer.
 - **Omgeving** (`omgeving.html`) — "Aan het water"-blok, filterbare tips (`water`, `stad`, `cultuur`, `activiteit`, `fietsen wandelen`, `natuur`, `dagtrips`), afstanden, eet- en drinktips, fotocredits.
 - **Contact** (`contact.html`) — contactgegevens, OpenStreetMap-kaart, routekaarten (auto, bus, trein, boot), reserveringsformulier en FAQ (`details`/`summary`). JSON-LD `ContactPage` + `FAQPage`.
 - **Juridisch** — algemene voorwaarden en privacybeleid in een rustige leeslayout.
