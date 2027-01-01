@@ -1,0 +1,38 @@
+{
+  "updated": "2026-12",
+  "headlineRating": 9.5,
+  "platforms": {
+    "bedandbreakfast": {
+      "label": "Bedandbreakfast.nl",
+      "rating": 9.5,
+      "scale": 10,
+      "count": 218,
+      "url": "https://www.bedandbreakfast.nl/bed-and-breakfast-nl/haren/b-b-lisa/74209/"
+    },
+    "booking": {
+      "label": "Booking.com",
+      "rating": 9.5,
+      "scale": 10,
+      "count": 148,
+      "url": "https://www.booking.com/hotel/nl/b-amp-b-lisa.html"
+    },
+    "airbnb": {
+      "label": "Airbnb",
+      "scale": 5,
+      "listings": [
+        {
+          "name": "Guesthouse",
+          "rating": 4.88,
+          "count": 101,
+          "url": "https://www.airbnb.com/rooms/26581497"
+        },
+        {
+          "name": "Tuinkamer",
+          "rating": 4.85,
+          "count": 20,
+          "url": "https://www.airbnb.com/rooms/44630875"
+        }
+      ]
+    }
+  }
+}
