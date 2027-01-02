@@ -42,7 +42,7 @@ De site is gepubliceerd met **GitHub Pages** via branch `main`, map `/ (root)`:
 ```
 bb-lisa/
 ├── index.html                  Home: hero, welkom, accommodaties, aan het water, reviews, omgeving, praktisch
-├── omgeving.html               Omgeving & tips: filters, 18 tips, afstanden, eten & drinken
+├── omgeving.html               Omgeving & tips: filters, 19 tips, afstanden, eten & drinken
 ├── contact.html                Contactgegevens, kaart, reserveringsformulier, route, FAQ
 ├── algemene-voorwaarden.html   Algemene voorwaarden
 ├── privacybeleid.html          Privacybeleid
@@ -128,6 +128,7 @@ Let op:
 | `local-hortus.webp` | [Doorgang in muur. Locatie, Chinese tuin Het Verborgen Rijk van Ming. Locatie. Hortus Haren 01.jpg](https://commons.wikimedia.org/wiki/File:Doorgang_in_muur._Locatie,_Chinese_tuin_Het_Verborgen_Rijk_van_Ming._Locatie._Hortus_Haren_01.jpg) | Dominicus Johannes Bergsma | CC BY-SA 4.0 |
 | `local-braak.webp` | [20200526 De Braak4 Paterswolde.jpg](https://commons.wikimedia.org/wiki/File:20200526_De_Braak4_Paterswolde.jpg) | Gouwenaar | CC BY-SA 4.0 |
 | `local-frieseveen.webp` | [20200526 Friesche Veen1 Paterswolde.jpg](https://commons.wikimedia.org/wiki/File:20200526_Friesche_Veen1_Paterswolde.jpg) | Gouwenaar | CC BY-SA 4.0 |
+| `local-onlanden.webp` | [Peize, Nederland Aug 23, onlanden.jpeg](https://commons.wikimedia.org/wiki/File:Peize,_Nederland_Aug_23,_onlanden.jpeg) | Ahospers | CC0 |
 | `local-zuidlaardermeer.webp` | [6538.Zuidlaardermeer.Wolfsbarge.DeGroeve.Landschap.jpg](https://commons.wikimedia.org/wiki/File:6538.Zuidlaardermeer.Wolfsbarge.DeGroeve.Landschap.jpg) | Andre Hosper | CC BY-SA 4.0 |
 | `local-paterswoldsemeer.webp` | [Paterswoldsemeer - steiger.jpg](https://commons.wikimedia.org/wiki/File:Paterswoldsemeer_-_steiger.jpg) | Hardscarf | CC BY-SA 4.0 |
 | `local-hoornseplas.webp` | [0157.HoornsePlas.Paterswolde.Groningen.jpg](https://commons.wikimedia.org/wiki/File:0157.HoornsePlas.Paterswolde.Groningen.jpg) | Andre Hosper | CC BY-SA 4.0 |
